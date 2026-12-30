@@ -1,4 +1,4 @@
-spark.read.json("/data/flight-data/json/2015-summary.json")\
+spark.read.json("/Volumes/workspace/spark_book/datasets/flight-data/json/2015-summary.json")\
   .createOrReplaceTempView("some_sql_view") # DF => SQL
 
 spark.sql("""

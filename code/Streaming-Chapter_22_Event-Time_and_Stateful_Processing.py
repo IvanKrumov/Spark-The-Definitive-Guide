@@ -1,10 +1,10 @@
 spark.conf.set("spark.sql.shuffle.partitions", 5)
-static = spark.read.json("/data/activity-data")
+static = spark.read.json("/Volumes/workspace/spark_book/datasets/activity-data")
 streaming = spark\
   .readStream\
   .schema(static.schema)\
   .option("maxFilesPerTrigger", 10)\
-  .json("/data/activity-data")
+  .json("/Volumes/workspace/spark_book/datasets/activity-data")
 
 
 # COMMAND ----------

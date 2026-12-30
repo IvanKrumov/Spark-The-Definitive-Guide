@@ -1,4 +1,4 @@
-bInput = spark.read.format("parquet").load("/data/binary-classification")\
+bInput = spark.read.format("parquet").load("/Volumes/workspace/spark_book/datasets/binary-classification")\
   .selectExpr("features", "cast(label as double) as label")
 
 
